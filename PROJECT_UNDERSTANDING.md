@@ -28,7 +28,7 @@ Vercel serves the files without a build step, server code, API or database. Clie
 
 ## What is intentionally not present
 
-There is no live payment flow, contact submission backend, newsletter, analytics, authentication, CMS or public donation destination. Donation pages clearly state that payment links are unavailable and do not collect payment details. The Contact page lists Wendoo's phone numbers, email and Asaba office address, but both the Contact and Get Involved forms stay disabled until an approved submission backend is supplied.
+There is no contact submission backend, newsletter, analytics, authentication or CMS. The Donate page links each currency card (NGN, GBP, USD) to Wendoo's hosted Flutterwave donation page as a plain same-tab link; the site itself collects no payment details and needs no CSP change for this. The Contact page lists Wendoo's phone numbers, email and Asaba office address, but both the Contact and Get Involved forms stay disabled until an approved submission backend is supplied.
 
 ## Local verification
 

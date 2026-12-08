@@ -36,6 +36,7 @@ main:focus { outline: none; }
 .currency-card:nth-child(3) .currency-symbol { color: var(--teal); }
 .currency-card h3 { margin: 0 0 9px; font-size: clamp(1.8rem, 2.55vw, 2.75rem); line-height: 1.05; }
 .currency-card p { margin: 0; color: #3d5a4a; font-size: .83rem; font-weight: 700; line-height: 1.45; }
+.currency-card .currency-donate { display: inline-flex; width: fit-content; margin-top: 20px; }
 
 .donate-impact { padding: 130px 0 140px; background: #e0e9dc; }
 .impact-inner { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: clamp(55px, 8vw, 125px); }
